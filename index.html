@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Todo</title>
+</head>
+<body>
+    <h1>todos</h1>
+    <div class="todo-app">
+        
+        <input id="toggle-all" type="checkbox" style="display: none;">
+        <label for="toggle-all" class="toggle-all-label"></label>
+        
+        <input class="new-todo" placeholder="What needs to be done?" />
+        
+        <ul class="todo-list"></ul>
+        
+        <div class="footer">
+            <span class="todo-count">n items left</span>
+            
+            <div class="filters">
+                <button data-filter="all" class="selected">All</button>
+                <button data-filter="active">Active</button>
+                <button data-filter="completed">Completed</button>
+            </div>
+            
+            <span class="clear-completed">Clear Completed</span>
+        </div>
+        
+    </div>
+    
+    <footer class="info">
+        <p>Double-click to edit a todo</p>
+        <p>Created by Postolache Iosif</p>
+        <p>Part of FILS</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
